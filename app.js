@@ -1,5 +1,4 @@
-
-const API = 'http://localhost:8080';
+const API = 'https://pokemongo-backend.onrender.com';
 let token = localStorage.getItem('pokemonToken'), items = [];
 const el = id => document.getElementById(id);
 
